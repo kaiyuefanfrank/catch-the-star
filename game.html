@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Play — Catch the Star</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="game-page">
+  <main class="game-shell">
+    <a class="back-link" href="index.html">← About the game</a>
+    <h1>Catch the Star <span aria-hidden="true">★</span></h1>
+    <p>Chase the star with your mouse. Get close to score!</p>
+    <div class="game-stats" aria-live="polite"><span>Score: <strong id="score">0</strong></span><span>Time: <strong id="time">30</strong>s</span></div>
+    <div id="canvas-holder" aria-label="Interactive chase game canvas"></div>
+    <p id="status" class="status" aria-live="polite">Press Start to play.</p>
+    <button id="start-button" class="primary-button" type="button">Start game</button>
+    <p class="hint">Desktop mouse or trackpad recommended. On touchscreens, drag your finger.</p>
+  </main>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.11.11/p5.min.js"></script>
+  <script src="sketch.js"></script>
+</body>
+</html>
